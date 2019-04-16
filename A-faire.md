@@ -1,0 +1,1 @@
+Faire en sorte qu'on puisse voir plus de caractéristiques à la fois (avec un moyen de faire défiler les caracs à gauche ?)
