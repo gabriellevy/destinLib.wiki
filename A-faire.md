@@ -5,3 +5,7 @@ Réparer le fonctionnement des événements :
 
 
 Faire en sorte qu'on puisse voir plus de caractéristiques à la fois (avec un moyen de faire défiler les caracs à gauche ?)
+
+ajouter un menu (désactivable mais prêt à être utiisé pour accéder à plusieurs utilisations de l'application). Menu d'accueil ou barre de menu je ne sais pas.
+
+Mode plein écran ?
