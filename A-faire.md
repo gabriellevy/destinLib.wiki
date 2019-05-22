@@ -9,3 +9,5 @@ Faire en sorte qu'on puisse voir plus de caractéristiques à la fois (avec un m
 ajouter un menu (désactivable mais prêt à être utiisé pour accéder à plusieurs utilisations de l'application). Menu d'accueil ou barre de menu je ne sais pas.
 
 Mode plein écran ?
+
+[Système d'actions de base](Système d'actions de base)
