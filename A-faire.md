@@ -10,4 +10,4 @@ ajouter un menu (désactivable mais prêt à être utiisé pour accéder à plus
 
 Mode plein écran ?
 
-[Système d'actions de base](Système d'actions de base)
+[Système d'actions de base](Système-d'actions-base)
