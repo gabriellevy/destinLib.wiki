@@ -1,12 +1,13 @@
+* finir le système de génération qui il me semble n'est pas fait pour les effets
 * ajouter les destructeurs
 * détruire les classes de génération lors du lancement
 * trier en 3 dossiers (gen, abs, exec) et ptêtre en faire un beau schéma final à garer et mettre dans le wiki
 * passer les pointeurs en smart pointers
 
 * Réparer le fonctionnement des événements : 
-- conditionnels
-- aléatoires
--des effets avec conditions while true.... (bof peut-être pas si utile..?)
+conditionnels
+aléatoires
+des effets avec conditions while true.... (bof peut-être pas si utile..?)
 
 * Faire en sorte qu'on puisse voir plus de caractéristiques à la fois (avec un moyen de faire défiler les caracs à gauche ?)
 
