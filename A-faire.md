@@ -2,7 +2,7 @@ Essayer de clarifier la gestion des caracs. Pistes :
 * faire des accesseurs dans les classes de personnage
 * clarifier la fonction de DataPerso : peut-être que ce devrait être une classe non modifiable après sa création (seulement une data, un genre de template) pour rendre plus instinctif le système (et le renommer TemplatePerso??)
 * rendre les caracs impossibles à modifier en dehors de histoire (préciser dans la classe Carac que ce sont des caracs à l'échelle de l'histoire)
-
+------------------------
 * passer les pointeurs en smart pointers
 * ajouter les destructeurs
 * détruire les classes de génération lors du lancement
