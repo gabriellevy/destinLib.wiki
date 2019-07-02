@@ -1,11 +1,7 @@
-Créer un wrapper sur Effet* (ou plutôt un builder GenererEffetSelectionneur) qui gère la création d'un effet qui contient des go to multiples vers divers effets selon le système de proba. Le résultat est un effet normal, juste plus simple à créer car on lui envoie une liste d'effets ou evt (donc de noeuds) qui contiennent au moins une proba et qu'il gère la connexion entre tout ça.
-Effet* GenerateurSelectionneurEvt(QVector<Noeud*> noeuds, id etc)
-{
-// test de noeud doivent être effets et evts et avoir des proba
-// création effet
-// ajout des go to
-// retour effet
-}
+Essayer de clarifier la gestion des caracs. Pistes : 
+* faire des accesseurs dans les classes de personnage
+* clarifier la fonction de DataPerso : peut-être que ce devrait être une classe non modifiable après sa création (seulement une data, un genre de template) pour rendre plus instinctif le système (et le renommer TemplatePerso??)
+* rendre les caracs impossibles à modifier en dehors de histoire (préciser dans la classe Carac que ce sont des caracs à l'échelle de l'histoire)
 
 * passer les pointeurs en smart pointers
 * ajouter les destructeurs
