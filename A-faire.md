@@ -1,3 +1,5 @@
+intégrer un système de random et de "dé" à destinLib
+
 Essayer de clarifier la gestion des caracs. Pistes : 
 * faire des accesseurs dans les classes de personnage
 * clarifier la fonction de DataPerso : peut-être que ce devrait être une classe non modifiable après sa création (seulement une data, un genre de template) pour rendre plus instinctif le système (et le renommer TemplatePerso??)
