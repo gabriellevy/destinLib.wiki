@@ -1,5 +1,5 @@
 intégrer un système de random et de "dé" à destinLib
-* au moins pour ne pas recréer de système de random sans arrêt, faire une classe dédiée
+* au moins pour ne pas recréer de système de random sans arrêt, faire une classe dédiée => fait, classe Aleatoire
 * puis mieux : rendre ça visuel et pouvoir simuler des lancer de dés de joueurs
 
 Essayer de clarifier la gestion des caracs. Pistes : 
