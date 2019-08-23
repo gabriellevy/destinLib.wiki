@@ -24,4 +24,6 @@ des effets avec conditions while true.... (bof peut-être pas si utile..?)
 
 * Mode plein écran ?
 
+* faire un système de chargement / déchargement de persos (= seulement une liste de caracs cad de paires avec id/valeur)
+
 [Système d'actions de base](Système-d'actions-base)
