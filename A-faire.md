@@ -1,4 +1,6 @@
-faire des fonctions raccoursic dans GenHistoire pour les ajoutereffet histoire de ne pas avoir à écrie m_GenerateurEvt-> tout le temps
+différencier les concepts d'univers de jeu et celui de fenêtre principale : je ne vois asp le rapport. D'où ça a bien pu venir ?
+
+faire des fonctions raccourci dans GenHistoire pour les ajoutereffet histoire de ne pas avoir à écrie m_GenerateurEvt-> tout le temps
 
 intégrer un système de random et de "dé" à destinLib
 * au moins pour ne pas recréer de système de random sans arrêt, faire une classe dédiée => fait, classe Aleatoire
