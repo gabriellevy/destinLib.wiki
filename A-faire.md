@@ -1,3 +1,5 @@
+Système de sauvegarde de personnage/histoire dans un fichier
+
 intégrer un système de random et de "dé" à destinLib
 * au moins pour ne pas recréer de système de random sans arrêt, faire une classe dédiée => fait, classe Aleatoire
 * puis mieux : rendre ça visuel et pouvoir simuler des lancer de dés de joueurs
