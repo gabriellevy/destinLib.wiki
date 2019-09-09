@@ -1,3 +1,5 @@
+Faire que par défaut le nom et image de personnage est caché sauf si on leur affecte quelque chose => pareil pour les caracs
+
 Système de sauvegarde de personnage/histoire dans un fichier
 
 intégrer un système de random et de "dé" à destinLib
