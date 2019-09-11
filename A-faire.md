@@ -1,10 +1,18 @@
+intégrer un système de random et de "dé" à destinLib
+* au moins pour ne pas recréer de système de random sans arrêt, faire une classe dédiée => fait, classe Aleatoire
+* puis mieux : rendre ça visuel et pouvoir simuler des lancer de dés de joueurs
+
+---
+problème avec GestionTransition : 
+est-ce que ce n'est appelé que quand on veut passer au noeud suivant ?
+dans ce cas ça devrait être à un seul endroit au lieu d'être disséminé non ?
+
+des fois ça semble être appelé juste pour savoir si il y a transition auto sans que ce soit encore le moment de la transition...
+----
 Faire que par défaut le nom et image de personnage est caché sauf si on leur affecte quelque chose => pareil pour les caracs
 
 Système de sauvegarde de personnage/histoire dans un fichier
 
-intégrer un système de random et de "dé" à destinLib
-* au moins pour ne pas recréer de système de random sans arrêt, faire une classe dédiée => fait, classe Aleatoire
-* puis mieux : rendre ça visuel et pouvoir simuler des lancer de dés de joueurs
 
 Essayer de clarifier la gestion des caracs. Pistes : 
 * faire des accesseurs dans les classes de personnage
