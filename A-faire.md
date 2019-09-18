@@ -1,3 +1,7 @@
+voir si on peut utiliser les lambdas pour simplifie utilisation des callback (une seule liste de params et les params connus à la génération passés via la lambda)
+
+-------
+
 intégrer un système de random et de "dé" à destinLib
 * au moins pour ne pas recréer de système de random sans arrêt, faire une classe dédiée => fait, classe Aleatoire
 * puis mieux : rendre ça visuel et pouvoir simuler des lancer de dés de joueurs
