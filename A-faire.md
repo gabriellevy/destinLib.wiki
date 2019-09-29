@@ -7,9 +7,7 @@ voir si on peut utiliser les lambdas pour simplifier utilisation des callback (u
 
 -------
 
-intégrer un système de random et de "dé" à destinLib
-* au moins pour ne pas recréer de système de random sans arrêt, faire une classe dédiée => fait, classe Aleatoire
-* puis mieux : rendre ça visuel et pouvoir simuler des lancer de dés de joueurs
+rendre le lancer de dé visuel et pouvoir simuler des lancer de dés de joueurs
 
 ---
 problème avec GestionTransition : 
@@ -20,11 +18,12 @@ des fois ça semble être appelé juste pour savoir si il y a transition auto sa
 ----
 Faire que par défaut le nom et image de personnage est caché sauf si on leur affecte quelque chose => pareil pour les caracs
 
+------
 Système de sauvegarde de personnage/histoire dans un fichier
-
-
+* faire un système de chargement / déchargement de persos (= seulement une liste de caracs cad de paires avec id/valeur)
+-------
 Essayer de clarifier la gestion des caracs. Pistes : 
-* faire des accesseurs dans les classes de personnage
+* l'appel en statique à GestionnaireCarac n'est pas le plus intuitif => faire des accesseurs dans les classes de personnage ?
 * clarifier la fonction de DataPerso : peut-être que ce devrait être une classe non modifiable après sa création (seulement une data, un genre de template) pour rendre plus instinctif le système (et le renommer TemplatePerso??)
 * rendre les caracs impossibles à modifier en dehors de histoire (préciser dans la classe Carac que ce sont des caracs à l'échelle de l'histoire)
 ------------------------
@@ -44,7 +43,5 @@ des effets avec conditions while true.... (bof peut-être pas si utile..?)
 * ajouter un menu (désactivable mais prêt à être utiisé pour accéder à plusieurs utilisations de l'application). Menu d'accueil ou barre de menu je ne sais pas.
 
 * Mode plein écran ?
-
-* faire un système de chargement / déchargement de persos (= seulement une liste de caracs cad de paires avec id/valeur)
 
 [Système d'actions de base](Système-d'actions-de-base)
