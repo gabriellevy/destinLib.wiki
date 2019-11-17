@@ -1,3 +1,10 @@
+faire fonctionner correctement le système ModeDeroulement
+*  en bloquant bien le déroulement en mode fini
+* en faisant qu'en mode Automatique il n'y a pas de bouton continuer, pas d'effaçage du texte précédent
+
+
+------
+
 sécuriser l'ajout d'effets et d'évts en surveillant que les ids ne sont pas déjà utilisés
 
 -----
