@@ -1,14 +1,3 @@
-faire fonctionner correctement le système ModeDeroulement
-*  en bloquant bien le déroulement en mode fini
-* en faisant qu'en mode Automatique il n'y a pas de bouton continuer, pas d'effaçage du texte précédent
-
-
-------
-
-sécuriser l'ajout d'effets et d'évts en surveillant que les ids ne sont pas déjà utilisés
-
------
-
 voir si on peut utiliser les lambdas pour simplifier utilisation des callback (une seule liste de params et les params connus à la génération passés via la lambda)
 => d'ailleurs pourquoi est-ce qu'il y a des params dans la liste de callbacks ?
  - pour le lancer de dé c'est un calcul fait au runtime donc en param ok
