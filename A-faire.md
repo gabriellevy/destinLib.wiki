@@ -1,3 +1,7 @@
+
+* trier en 3 dossiers (gen, abs, exec) et ptêtre en faire un beau schéma final à garer et mettre dans le wiki
+
+
 voir si on peut utiliser les lambdas pour simplifier utilisation des callback (une seule liste de params et les params connus à la génération passés via la lambda)
 => d'ailleurs pourquoi est-ce qu'il y a des params dans la liste de callbacks ?
  - pour le lancer de dé c'est un calcul fait au runtime donc en param ok
@@ -22,14 +26,7 @@ Système de sauvegarde de personnage/histoire dans un fichier
 * passer les pointeurs en smart pointers
 * ajouter les destructeurs
 * détruire les classes de génération lors du lancement
-* trier en 3 dossiers (gen, abs, exec) et ptêtre en faire un beau schéma final à garer et mettre dans le wiki
 
-* Réparer le fonctionnement des événements : 
-conditionnels
-aléatoires
-des effets avec conditions while true.... (bof peut-être pas si utile..?)
-
-* Faire en sorte qu'on puisse voir plus de caractéristiques à la fois (avec un moyen de faire défiler les caracs à gauche ?)
 
 * ajouter un menu (désactivable mais prêt à être utiisé pour accéder à plusieurs utilisations de l'application). Menu d'accueil ou barre de menu je ne sais pas.
 
