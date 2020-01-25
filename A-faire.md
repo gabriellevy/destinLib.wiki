@@ -1,7 +1,3 @@
-
-* trier en 3 dossiers (gen, abs, exec) et ptêtre en faire un beau schéma final à garer et mettre dans le wiki
-
-
 voir si on peut utiliser les lambdas pour simplifier utilisation des callback (une seule liste de params et les params connus à la génération passés via la lambda)
 => d'ailleurs pourquoi est-ce qu'il y a des params dans la liste de callbacks ?
  - pour le lancer de dé c'est un calcul fait au runtime donc en param ok
