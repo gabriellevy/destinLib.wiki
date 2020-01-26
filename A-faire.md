@@ -1,4 +1,4 @@
-* passer les pointeurs en smart pointers
+* passer les pointeurs en smart pointers => ok pour les Noeud* , restent les ExecNoeud*
 ---
 voir si on peut utiliser les lambdas pour simplifier utilisation des callback (une seule liste de params et les params connus à la génération passés via la lambda)
 => d'ailleurs pourquoi est-ce qu'il y a des params dans la liste de callbacks ?
