@@ -1,6 +1,5 @@
-détruire les classes de génération lors du lancement
-----------------
-
+* passer les pointeurs en smart pointers
+---
 voir si on peut utiliser les lambdas pour simplifier utilisation des callback (une seule liste de params et les params connus à la génération passés via la lambda)
 => d'ailleurs pourquoi est-ce qu'il y a des params dans la liste de callbacks ?
  - pour le lancer de dé c'est un calcul fait au runtime donc en param ok
@@ -22,11 +21,8 @@ Système de sauvegarde de personnage/histoire dans un fichier
 * faire un système de chargement / déchargement de persos (= seulement une liste de caracs cad de paires avec id/valeur)
 
 ------------------------
-* passer les pointeurs en smart pointers
+
 * ajouter les destructeurs
-* détruire les classes de génération lors du lancement
-
-
 * ajouter un menu (désactivable mais prêt à être utiisé pour accéder à plusieurs utilisations de l'application). Menu d'accueil ou barre de menu je ne sais pas.
 
 * Mode plein écran ?
