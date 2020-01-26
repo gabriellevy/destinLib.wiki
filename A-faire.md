@@ -22,7 +22,7 @@ Système de sauvegarde de personnage/histoire dans un fichier
 
 ------------------------
 
-* ajouter les destructeurs
+* ajouter les destructeurs (pas grand chose normalement vu que tout est passé en smart_pointer)
 * ajouter un menu (désactivable mais prêt à être utiisé pour accéder à plusieurs utilisations de l'application). Menu d'accueil ou barre de menu je ne sais pas.
 
 * Mode plein écran ?
