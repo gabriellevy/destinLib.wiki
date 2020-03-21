@@ -1,4 +1,4 @@
-* passer les pointeurs en smart pointers => ok pour les Noeud* , restent les ExecNoeud*
+gérer l'exécution dans un navigateur web
 ---
 voir si on peut utiliser les lambdas pour simplifier utilisation des callback (une seule liste de params et les params connus à la génération passés via la lambda)
 => d'ailleurs pourquoi est-ce qu'il y a des params dans la liste de callbacks ?
@@ -13,8 +13,6 @@ est-ce que ce n'est appelé que quand on veut passer au noeud suivant ?
 dans ce cas ça devrait être à un seul endroit au lieu d'être disséminé non ?
 
 des fois ça semble être appelé juste pour savoir si il y a transition auto sans que ce soit encore le moment de la transition...
-----
-Faire que par défaut le nom et image de personnage est caché sauf si on leur affecte quelque chose => pareil pour les caracs
 
 ------
 Système de sauvegarde de personnage/histoire dans un fichier
@@ -23,6 +21,7 @@ Système de sauvegarde de personnage/histoire dans un fichier
 ------------------------
 
 * ajouter les destructeurs (pas grand chose normalement vu que tout est passé en smart_pointer)
+------
 * ajouter un menu (désactivable mais prêt à être utiisé pour accéder à plusieurs utilisations de l'application). Menu d'accueil ou barre de menu je ne sais pas.
 
 * Mode plein écran ?
