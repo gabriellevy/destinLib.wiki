@@ -1,3 +1,5 @@
+icône de désactivation de son
+----------------
 gérer l'exécution dans un navigateur web
 ---
 voir si on peut utiliser les lambdas pour simplifier utilisation des callback (une seule liste de params et les params connus à la génération passés via la lambda)
